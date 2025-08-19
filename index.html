@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Menú Digital Moderno - Bebidas y Crepas</title>
+  <link href="https://fonts.googleapis.com/css2?family=Pacifico&family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <header>
+    <h1>🥤 Menú Digital</h1>
+    <p>Frappés · Licuados · Crepas · Bebidas frías</p>
+  </header>
+
+  <section class="menu">
+    <div class="card frappe">
+      <img src="https://i.ytimg.com/vi/BZoL94dbxv8/sddefault.jpg" alt="Frappé Chocolate">
+      <div class="card-content">
+        <h3>Frappé de Chocolate</h3>
+        <p>Cremoso frappé con chocolate y crema batida.</p>
+        <p class="price">$55 MXN</p>
+        <button class="btn" onclick="agregarPedido('Frappé de Chocolate', 55)">Agregar al pedido</button>
+      </div>
+    </div>
+
+    <div class="card frappe">
+      <img src="https://i.ytimg.com/vi/BZoL94dbxv8/sddefault.jpg" alt="Frappé Caramelo">
+      <div class="card-content">
+        <h3>Frappé de Caramelo</h3>
+        <p>Dulce y refrescante frappé con jarabe de caramelo.</p>
+        <p class="price">$60 MXN</p>
+        <button class="btn" onclick="agregarPedido('Frappé de Caramelo', 60)">Agregar al pedido</button>
+      </div>
+    </div>
+
+    <div class="card licuado">
+      <img src="https://i.ytimg.com/vi/BZoL94dbxv8/sddefault.jpg" alt="Licuado Plátano">
+      <div class="card-content">
+        <h3>Licuado de Plátano</h3>
+        <p>Natural y energético, hecho con leche fresca y plátano.</p>
+        <p class="price">$45 MXN</p>
+        <button class="btn" onclick="agregarPedido('Licuado de Plátano', 45)">Agregar al pedido</button>
+      </div>
+    </div>
+
+    <div class="card licuado">
+      <img src="https://i.ytimg.com/vi/BZoL94dbxv8/sddefault.jpg" alt="Licuado Fresa">
+      <div class="card-content">
+        <h3>Licuado de Fresa</h3>
+        <p>Refrescante licuado con fresas naturales y leche.</p>
+        <p class="price">$50 MXN</p>
+        <button class="btn" onclick="agregarPedido('Licuado de Fresa', 50)">Agregar al pedido</button>
+      </div>
+    </div>
+
+    <div class="card crepa">
+      <img src="https://i.ytimg.com/vi/BZoL94dbxv8/sddefault.jpg" alt="Crepa Nutella">
+      <div class="card-content">
+        <h3>Crepa de Nutella</h3>
+        <p>Crepa rellena de nutella y decorada con frutas.</p>
+        <p class="price">$70 MXN</p>
+        <button class="btn" onclick="agregarPedido('Crepa de Nutella', 70)">Agregar al pedido</button>
+      </div>
+    </div>
+
+    <div class="card crepa">
+      <img src="https://i.ytimg.com/vi/BZoL94dbxv8/sddefault.jpg" alt="Crepa Fresa">
+      <div class="card-content">
+        <h3>Crepa de Fresa</h3>
+        <p>Suave crepa rellena de fresas y crema batida.</p>
+        <p class="price">$75 MXN</p>
+        <button class="btn" onclick="agregarPedido('Crepa de Fresa', 75)">Agregar al pedido</button>
+      </div>
+    </div>
+  </section>
+
+  <section class="pedido">
+    <h2>🛒 Tu Pedido</h2>
+    <ul id="lista-pedido"></ul>
+    <p><strong>Total: </strong>$<span id="total">0</span> MXN</p>
+  </section>
+
+  <script src="js/script.js"></script>
+
+</body>
+</html>
